@@ -367,7 +367,7 @@
     console.error(err);
     $("#grid").innerHTML =
       '<div class="empty"><h3>상품 정보를 불러오지 못했습니다</h3>' +
-      "<p>잠시 후 새로고침해 주세요. 계속 같은 화면이 나오면 상품 데이터 파일(assets/products.json)을 확인해 주세요.</p></div>';
+      "<p>잠시 후 새로고침해 주세요. 계속 같은 화면이 나오면 상품 데이터 파일(assets/products.json)을 확인해 주세요.</p></div>";
     $("#resultCount").textContent = "0";
   }
 
