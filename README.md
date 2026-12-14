@@ -66,6 +66,9 @@ git push origin main
 푸시 후 1~2분이면 `https://bestgreen97-source.github.io/` 에 반영됩니다.
 Pages 설정: Settings → Pages → Source = `Deploy from a branch`, Branch = `main` / `/ (root)`.
 
+> CSS/JS를 고친 뒤 방문자에게 바로 반영되게 하려면 `index.html` 끝부분의 `?v=20261214` 숫자를
+> 올려 주세요(`assets/styles.css?v=...`, `assets/app.js?v=...`). 브라우저 캐시 때문에 예전 파일이 보이는 것을 막습니다.
+
 ## 안내 문구
 
 푸터에 쿠팡 파트너스 대가성 문구가 들어 있습니다.
