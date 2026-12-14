@@ -88,7 +88,7 @@
     if (state.cat !== "all" && p.category !== state.cat) return false;
     if (!state.q) return true;
     var hay = norm(
-      [p.name, p.nameSub, p.brand, p.summary, p.reason, catLabel(p.category)]
+      [p.name, p.nameSub, p.brand, p.summary, p.reason]
         .concat(p.tags || [])
         .concat(p.checkpoints || [])
         .join(" ")
@@ -327,6 +327,11 @@
 
     input.addEventListener("input", function () {
       state.q = input.value.trim();
+      // 검색은 전체 상품을 대상으로 한다. 카테고리가 걸려 있으면 전체로 돌린다.
+      if (state.q && state.cat !== "all") {
+        state.cat = "all";
+        renderTabs();
+      }
       box.classList.toggle("has-value", !!input.value);
       renderGrid();
     });
