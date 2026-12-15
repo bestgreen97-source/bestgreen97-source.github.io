@@ -1,12 +1,12 @@
 {
   "_readme": [
     "상품을 고치거나 추가하려면 products 배열을 수정하면 됩니다. 페이지가 이 파일을 그대로 읽습니다.",
-    "쿠팡 파트너스 승인 후에는 각 상품의 coupangUrl 값을 'https://link.coupang.com/a/XXXXXX' 형태의 파트너스 링크로 바꾸기만 하면 됩니다. 다른 코드는 손대지 않아도 됩니다.",
+    "coupangUrl은 쿠팡 파트너스에서 발급한 제휴 단축 링크(https://link.coupang.com/a/XXXXXX)입니다. 링크를 바꿀 때는 같은 형식의 파트너스 링크를 넣어 주세요.",
     "상품을 지울 때는 해당 객체를 지우면 카테고리 개수와 탭 숫자도 자동으로 다시 계산됩니다.",
-    "linkType은 현재 'search'(쿠팡 검색 결과 연결)입니다. 파트너스 링크로 바꾸면 'partner'로 적어 두세요."
+    "linkType은 'partner'입니다. 쿠팡 파트너스 활동 고지 문구는 index.html 하단과 각 상품 카드에 표시됩니다."
   ],
-  "siteUpdated": "2026-12-14",
-  "linkType": "search",
+  "siteUpdated": "2026-12-15",
+  "linkType": "partner",
   "categories": [
     {
       "id": "all",
@@ -58,7 +58,7 @@
         "세트 구성"
       ],
       "featured": true,
-      "coupangUrl": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%AC%EC%98%A4+%EB%B8%8C%EC%9D%B460+%EB%93%9C%EB%A6%BD+%EC%84%B8%ED%8A%B8"
+      "coupangUrl": "https://link.coupang.com/a/ju0NoYYRSC"
     },
     {
       "id": "kalita-wave-185",
@@ -83,7 +83,7 @@
         "세라믹",
         "초보 추천"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%EC%B9%BC%EB%A6%AC%ED%83%80+%EC%9B%A8%EC%9D%B4%EB%B8%8C+185+%EB%93%9C%EB%A6%AC%ED%8D%BC",
+      "coupangUrl": "https://link.coupang.com/a/ju0RA3eNFs",
       "featured": false
     },
     {
@@ -109,7 +109,7 @@
         "눈금",
         "1~2인용"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%AC%EC%98%A4+V60+%EC%9C%A0%EB%A6%AC+%EC%84%9C%EB%B2%84+360",
+      "coupangUrl": "https://link.coupang.com/a/ju0SU35bDo",
       "featured": false
     },
     {
@@ -135,7 +135,7 @@
         "V60·웨이브 호환",
         "20각"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EA%B0%80%EB%AF%B8+%EB%93%9C%EB%A6%AC%ED%8D%BC+M",
+      "coupangUrl": "https://link.coupang.com/a/ju0Ukjg6sC",
       "featured": false
     },
     {
@@ -162,7 +162,7 @@
         "미세 조정"
       ],
       "featured": true,
-      "coupangUrl": "https://www.coupang.com/np/search?q=%ED%83%80%EC%9E%84%EB%AA%A8%EC%96%B4+C3+ESP+%ED%95%B8%EB%93%9C%EB%B0%80"
+      "coupangUrl": "https://link.coupang.com/a/ju0VAMSkY8"
     },
     {
       "id": "timemore-basic2",
@@ -187,7 +187,7 @@
         "0.1g",
         "타이머"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%ED%83%80%EC%9E%84%EB%AA%A8%EC%96%B4+%EB%B8%94%EB%9E%99%EB%AF%B8%EB%9F%AC+%EB%B2%A0%EC%9D%B4%EC%A7%812+%EC%A0%80%EC%9A%B8",
+      "coupangUrl": "https://link.coupang.com/a/ju0WPZjliC",
       "featured": false
     },
     {
@@ -213,7 +213,7 @@
         "핸드드립 전용",
         "프리미엄"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%ED%8E%A0%EB%A1%9C%EC%9A%B0+%EC%98%A4%EB%93%9C+%EB%B8%8C%EB%A3%A8+%EA%B7%B8%EB%9D%BC%EC%9D%B8%EB%8D%94+2%EC%84%B8%EB%8C%80",
+      "coupangUrl": "https://link.coupang.com/a/ju0X9v0Y1s",
       "featured": false
     },
     {
@@ -239,7 +239,7 @@
         "구스넥",
         "핸드드립"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%ED%8E%A0%EB%A1%9C%EC%9A%B0+%EC%8A%A4%ED%83%9C%EA%B7%B8+EKG+%EC%A0%84%EA%B8%B0%ED%8F%AC%ED%8A%B8",
+      "coupangUrl": "https://link.coupang.com/a/ju0ZtW4g68",
       "featured": false
     },
     {
@@ -265,7 +265,7 @@
         "가성비",
         "인덕션 주의"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%EB%B9%84%EC%95%8C%EB%A0%88%EB%9D%A0+%EB%AA%A8%EC%B9%B4+%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4+3%EC%BB%B5",
+      "coupangUrl": "https://link.coupang.com/a/ju00KYo3K8",
       "featured": false
     },
     {
@@ -291,7 +291,7 @@
         "스팀 완드",
         "그라인더 별도"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A0%88%EB%B9%8C+%EB%B0%A4%EB%B9%84%EB%85%B8+%ED%94%8C%EB%9F%AC%EC%8A%A4",
+      "coupangUrl": "https://link.coupang.com/a/ju01TgvmNg",
       "featured": false
     },
     {
@@ -317,7 +317,7 @@
         "100매",
         "02 사이즈"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%AC%EC%98%A4+V60+%ED%95%84%ED%84%B0+02+100%EB%A7%A4",
+      "coupangUrl": "https://link.coupang.com/a/ju023nDYFU",
       "featured": false
     },
     {
@@ -343,7 +343,7 @@
         "100매",
         "185 전용"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%EC%B9%BC%EB%A6%AC%ED%83%80+%EC%9B%A8%EC%9D%B4%EB%B8%8C+%ED%95%84%ED%84%B0+185+100%EB%A7%A4",
+      "coupangUrl": "https://link.coupang.com/a/ju04hsC4ho",
       "featured": false
     },
     {
@@ -369,7 +369,7 @@
         "세정제",
         "소모품"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%AC%EC%98%A4+%EA%B7%B8%EB%9D%BC%EC%9D%B8%EB%8D%94+%ED%81%B4%EB%A6%AC%EB%84%88",
+      "coupangUrl": "https://link.coupang.com/a/ju05lCL9VY",
       "featured": false
     },
     {
@@ -395,7 +395,7 @@
         "밀폐",
         "200~250g"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%EC%96%B4%EB%B0%98+%EC%97%90%EC%96%B4%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%94%84+%EC%9B%90%EB%91%90+%EB%B3%B4%EA%B4%80%ED%86%B5",
+      "coupangUrl": "https://link.coupang.com/a/ju06tQS4ho",
       "featured": false
     },
     {
@@ -421,7 +421,7 @@
         "고소한 맛",
         "홀빈"
       ],
-      "coupangUrl": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4+%ED%95%98%EC%9A%B0%EC%8A%A4+%EB%B8%94%EB%A0%8C%EB%93%9C+%EC%9B%90%EB%91%90+1.13kg",
+      "coupangUrl": "https://link.coupang.com/a/ju07z3I36y",
       "featured": false
     }
   ]
