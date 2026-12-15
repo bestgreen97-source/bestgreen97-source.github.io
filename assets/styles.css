@@ -1357,3 +1357,6 @@ a {
     break-inside: avoid;
   }
 }
+
+.price-band{font-weight:700;margin:.25rem 0}
+input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
