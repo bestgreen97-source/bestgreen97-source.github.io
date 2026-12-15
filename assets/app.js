@@ -174,6 +174,7 @@
       esc(p.name) +
       (p.nameSub ? '<span class="name-sub">' + esc(p.nameSub) + "</span>" : "") +
       "</h3>" +
+      (p.priceBand ? '<p class="price-band">대략 ' + esc(p.priceBand) + '</p>' : "") +
       '<p class="summary">' +
       esc(p.summary) +
       "</p>" +
