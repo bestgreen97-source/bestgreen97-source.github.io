@@ -58,7 +58,8 @@
         "세트 구성"
       ],
       "featured": true,
-      "coupangUrl": "https://link.coupang.com/a/ju0NoYYRSC"
+      "coupangUrl": "https://link.coupang.com/a/ju0NoYYRSC",
+      "priceBand": "2~3만원대"
     },
     {
       "id": "kalita-wave-185",
@@ -84,7 +85,8 @@
         "초보 추천"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju0RA3eNFs",
-      "featured": false
+      "featured": false,
+      "priceBand": "2~3만원대"
     },
     {
       "id": "hario-v60-server",
@@ -110,7 +112,8 @@
         "1~2인용"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju0SU35bDo",
-      "featured": false
+      "featured": false,
+      "priceBand": "1~2만원대"
     },
     {
       "id": "origami-dripper",
@@ -136,7 +139,8 @@
         "20각"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju0Ukjg6sC",
-      "featured": false
+      "featured": false,
+      "priceBand": "3~5만원대"
     },
     {
       "id": "timemore-c3-esp",
@@ -162,7 +166,8 @@
         "미세 조정"
       ],
       "featured": true,
-      "coupangUrl": "https://link.coupang.com/a/ju0VAMSkY8"
+      "coupangUrl": "https://link.coupang.com/a/ju0VAMSkY8",
+      "priceBand": "5~7만원대"
     },
     {
       "id": "timemore-basic2",
@@ -188,7 +193,8 @@
         "타이머"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju0WPZjliC",
-      "featured": false
+      "featured": false,
+      "priceBand": "4~6만원대"
     },
     {
       "id": "fellow-ode-2",
@@ -214,7 +220,8 @@
         "프리미엄"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju0X9v0Y1s",
-      "featured": false
+      "featured": false,
+      "priceBand": "40만원대"
     },
     {
       "id": "fellow-stagg-ekg",
@@ -240,7 +247,8 @@
         "핸드드립"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju0ZtW4g68",
-      "featured": false
+      "featured": false,
+      "priceBand": "20만원대"
     },
     {
       "id": "bialetti-moka-3",
@@ -266,7 +274,8 @@
         "인덕션 주의"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju00KYo3K8",
-      "featured": false
+      "featured": false,
+      "priceBand": "4~6만원대"
     },
     {
       "id": "breville-bambino-plus",
@@ -292,7 +301,8 @@
         "그라인더 별도"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju01TgvmNg",
-      "featured": false
+      "featured": false,
+      "priceBand": "50~70만원대"
     },
     {
       "id": "hario-v60-filter",
@@ -318,7 +328,8 @@
         "02 사이즈"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju023nDYFU",
-      "featured": false
+      "featured": false,
+      "priceBand": "1만원 미만"
     },
     {
       "id": "kalita-wave-filter",
@@ -344,7 +355,8 @@
         "185 전용"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju04hsC4ho",
-      "featured": false
+      "featured": false,
+      "priceBand": "1만원 미만"
     },
     {
       "id": "hario-grinder-cleaner",
@@ -370,7 +382,8 @@
         "소모품"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju05lCL9VY",
-      "featured": false
+      "featured": false,
+      "priceBand": "1~2만원대"
     },
     {
       "id": "urban-airscape",
@@ -396,7 +409,8 @@
         "200~250g"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju06tQS4ho",
-      "featured": false
+      "featured": false,
+      "priceBand": "3~5만원대"
     },
     {
       "id": "starbucks-house-blend",
@@ -422,7 +436,8 @@
         "홀빈"
       ],
       "coupangUrl": "https://link.coupang.com/a/ju07z3I36y",
-      "featured": false
+      "featured": false,
+      "priceBand": "2~3만원대"
     }
   ]
 }
