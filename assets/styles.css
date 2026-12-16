@@ -872,20 +872,19 @@ a {
 /* 카드 상단 — 실제 제품 사진 */
 .card-photo {
   position: absolute;
-  inset: 0;
+  inset: 10px 10px 8px;
   z-index: 1;
-  padding: 10px 10px 8px;
-  display: grid;
-  place-items: center;
+  display: block;
+  background: #fff;
+  border-radius: 10px;
+  padding: 4px;
 }
 
 .card-photo img.photo {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
-  background: #fff;
-  padding: 4px;
-  border-radius: 10px;
   transition: transform 0.3s ease;
 }
 
