@@ -218,7 +218,13 @@
       checks +
       "</ul></div></details>" +
       '<div class="card-cta">' +
-      '<a class="btn" href="' +
+      '<a class="btn" data-coupang-click="card" data-product-id="' +
+      esc(p.id) +
+      '" data-product-name="' +
+      esc(p.name) +
+      '" data-category="' +
+      esc(p.category) +
+      '" href="' +
       esc(p.coupangUrl) +
       '" target="_blank" rel="noopener noreferrer' +
       target +
@@ -315,6 +321,10 @@
     cta.target = "_blank";
     cta.rel = "noopener noreferrer" + (isPartner(pick.coupangUrl) ? " sponsored" : "");
     cta.setAttribute("aria-label", pick.name + " 쿠팡에서 보기 (새 창)");
+    cta.dataset.coupangClick = "today";
+    cta.dataset.productId = pick.id;
+    cta.dataset.productName = pick.name;
+    cta.dataset.category = pick.category;
 
     $("#todayPhoto").innerHTML = photoHtml(pick, "today-photo-img") + glyphFallback(pick);
 
@@ -343,6 +353,43 @@
 
   /* ---------- 이벤트 ---------- */
   function bind() {
+    // 제품별 유입 검토용 GA 이벤트: 쿠팡 클릭(select_item/coupang_click), 카드 펼치기(view_item)
+    document.addEventListener("click", function (e) {
+      var link = e.target.closest("[data-coupang-click]");
+      if (link && typeof window.gtag === "function") {
+        var item = {
+          item_id: link.dataset.productId || "",
+          item_name: link.dataset.productName || "",
+          item_category: link.dataset.category || ""
+        };
+        window.gtag("event", "select_item", {
+          item_list_name: link.dataset.coupangClick || "card",
+          items: [item]
+        });
+        window.gtag("event", "coupang_click", {
+          product_id: item.item_id,
+          product_name: item.item_name,
+          category: item.item_category,
+          cta_position: link.dataset.coupangClick || "card"
+        });
+        return;
+      }
+      var summary = e.target.closest(".card details.disclose > summary");
+      if (summary && typeof window.gtag === "function") {
+        var card = summary.closest(".card");
+        var details = summary.parentElement;
+        if (card && details && !details.open) {
+          var pid = (card.id || "").replace(/^p-/, "");
+          var prod = (DATA.products || []).filter(function (p) { return p.id === pid; })[0];
+          if (prod) {
+            window.gtag("event", "view_item", {
+              items: [{ item_id: prod.id, item_name: prod.name, item_category: prod.category }]
+            });
+          }
+        }
+      }
+    });
+
     $("#tabs").addEventListener("click", function (e) {
       var tab = e.target.closest(".tab");
       if (!tab) return;
