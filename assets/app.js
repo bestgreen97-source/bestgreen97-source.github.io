@@ -74,7 +74,7 @@
 
   /* ---------- 실제 제품 사진 ---------- */
   // 사진이 없거나 로드에 실패하면 카테고리 라인 아이콘으로 대체합니다.
-  function photoHtml(p, cls, eager) {
+  function photoHtml(p, cls) {
     if (!p.image) return "";
     return (
       '<img class="' +
@@ -83,9 +83,7 @@
       esc(p.image) +
       '" alt="' +
       esc(p.name) +
-      '" width="600" height="600" loading="' +
-      (eager ? "eager" : "lazy") +
-      '" decoding="async"' +
+      '" width="600" height="600" decoding="async"' +
       ' onerror="this.style.display=&#39;none&#39;;var f=this.parentNode.querySelector(&#39;.glyph-fallback&#39;);if(f)f.style.display=&#39;block&#39;;" />'
     );
   }
@@ -189,7 +187,7 @@
       '<div class="card-visual">' +
       badge +
       '<div class="card-photo">' +
-      photoHtml(p, "photo", false) +
+      photoHtml(p, "photo") +
       glyphFallback(p) +
       "</div>" +
       "</div>" +
@@ -318,7 +316,7 @@
     cta.rel = "noopener noreferrer" + (isPartner(pick.coupangUrl) ? " sponsored" : "");
     cta.setAttribute("aria-label", pick.name + " 쿠팡에서 보기 (새 창)");
 
-    $("#todayPhoto").innerHTML = photoHtml(pick, "today-photo-img", true) + glyphFallback(pick);
+    $("#todayPhoto").innerHTML = photoHtml(pick, "today-photo-img") + glyphFallback(pick);
 
     var btn = $("#todayReasonBtn");
     btn.onclick = function () {
