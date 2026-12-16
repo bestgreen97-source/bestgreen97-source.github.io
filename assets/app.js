@@ -72,6 +72,34 @@
     return GLYPHS[cat] || GLYPHS.bean;
   }
 
+  /* ---------- 실제 제품 사진 ---------- */
+  // 사진이 없거나 로드에 실패하면 카테고리 라인 아이콘으로 대체합니다.
+  function photoHtml(p, cls, eager) {
+    if (!p.image) return "";
+    return (
+      '<img class="' +
+      cls +
+      '" src="' +
+      esc(p.image) +
+      '" alt="' +
+      esc(p.name) +
+      '" width="600" height="600" loading="' +
+      (eager ? "eager" : "lazy") +
+      '" decoding="async"' +
+      ' onerror="this.style.display=&#39;none&#39;;var f=this.parentNode.querySelector(&#39;.glyph-fallback&#39;);if(f)f.style.display=&#39;block&#39;;" />'
+    );
+  }
+
+  function glyphFallback(p) {
+    return (
+      '<div class="glyph glyph-fallback"' +
+      (p.image ? "" : ' style="display:block"') +
+      ">" +
+      glyph(p.category) +
+      "</div>"
+    );
+  }
+
   function catLabel(id) {
     var c = DATA.categories.filter(function (x) {
       return x.id === id;
@@ -160,8 +188,9 @@
       '">' +
       '<div class="card-visual">' +
       badge +
-      '<div class="glyph">' +
-      glyph(p.category) +
+      '<div class="card-photo">' +
+      photoHtml(p, "photo", false) +
+      glyphFallback(p) +
       "</div>" +
       "</div>" +
       '<div class="card-body">' +
@@ -289,7 +318,7 @@
     cta.rel = "noopener noreferrer" + (isPartner(pick.coupangUrl) ? " sponsored" : "");
     cta.setAttribute("aria-label", pick.name + " 쿠팡에서 보기 (새 창)");
 
-    $("#todayGlyph").innerHTML = glyph(pick.category);
+    $("#todayPhoto").innerHTML = photoHtml(pick, "today-photo-img", true) + glyphFallback(pick);
 
     var btn = $("#todayReasonBtn");
     btn.onclick = function () {

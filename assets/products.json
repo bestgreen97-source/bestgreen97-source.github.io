@@ -3,9 +3,10 @@
     "상품을 고치거나 추가하려면 products 배열을 수정하면 됩니다. 페이지가 이 파일을 그대로 읽습니다.",
     "coupangUrl은 쿠팡 파트너스에서 발급한 제휴 단축 링크(https://link.coupang.com/a/XXXXXX)입니다. 링크를 바꿀 때는 같은 형식의 파트너스 링크를 넣어 주세요.",
     "상품을 지울 때는 해당 객체를 지우면 카테고리 개수와 탭 숫자도 자동으로 다시 계산됩니다.",
-    "linkType은 'partner'입니다. 쿠팡 파트너스 활동 고지 문구는 index.html 하단과 각 상품 카드에 표시됩니다."
+    "linkType은 'partner'입니다. 쿠팡 파트너스 활동 고지 문구는 index.html 하단과 각 상품 카드에 표시됩니다.",
+    "image는 저장소 안에 있는 실제 제품 사진 경로(assets/images/products/{id}.jpg)입니다. 사진을 바꿀 때는 같은 이름의 파일을 교체하면 됩니다."
   ],
-  "siteUpdated": "2026-12-15",
+  "siteUpdated": "2026-12-16",
   "linkType": "partner",
   "categories": [
     {
@@ -36,6 +37,7 @@
   "products": [
     {
       "id": "hario-v60-set",
+      "image": "assets/images/products/hario-v60-set.jpg",
       "name": "하리오 V60 드립 세트",
       "nameSub": "VDG-02 · 02 사이즈 (1~2잔)",
       "brand": "하리오(HARIO)",
@@ -63,6 +65,7 @@
     },
     {
       "id": "kalita-wave-185",
+      "image": "assets/images/products/kalita-wave-185.jpg",
       "name": "칼리타 웨이브 185 드리퍼",
       "nameSub": "세라믹 · 1~2잔",
       "brand": "칼리타(KALITA)",
@@ -90,6 +93,7 @@
     },
     {
       "id": "hario-v60-server",
+      "image": "assets/images/products/hario-v60-server.jpg",
       "name": "하리오 V60 유리 서버",
       "nameSub": "360ml · 눈금 표시",
       "brand": "하리오(HARIO)",
@@ -117,6 +121,7 @@
     },
     {
       "id": "origami-dripper",
+      "image": "assets/images/products/origami-dripper.jpg",
       "name": "오리가미 드리퍼",
       "nameSub": "M 사이즈 · 세라믹/플라스틱",
       "brand": "오리가미(ORIGAMI)",
@@ -144,6 +149,7 @@
     },
     {
       "id": "timemore-c3-esp",
+      "image": "assets/images/products/timemore-c3-esp.jpg",
       "name": "타임모어 C3 ESP 핸드밀",
       "nameSub": "스테인리스 날 · 미세 조정",
       "brand": "타임모어(TIMEMORE)",
@@ -171,6 +177,7 @@
     },
     {
       "id": "timemore-basic2",
+      "image": "assets/images/products/timemore-basic2.jpg",
       "name": "타임모어 블랙미러 베이직2 저울",
       "nameSub": "0.1g 단위 · 자동 타이머",
       "brand": "타임모어(TIMEMORE)",
@@ -198,6 +205,7 @@
     },
     {
       "id": "fellow-ode-2",
+      "image": "assets/images/products/fellow-ode-2.jpg",
       "name": "펠로우 오드 브루 그라인더 2세대",
       "nameSub": "전동 · 핸드드립용",
       "brand": "펠로우(FELLOW)",
@@ -225,6 +233,7 @@
     },
     {
       "id": "fellow-stagg-ekg",
+      "image": "assets/images/products/fellow-stagg-ekg.jpg",
       "name": "펠로우 스태그 EKG 전기포트",
       "nameSub": "0.6L · 1도 단위 온도 설정",
       "brand": "펠로우(FELLOW)",
@@ -252,6 +261,7 @@
     },
     {
       "id": "bialetti-moka-3",
+      "image": "assets/images/products/bialetti-moka-3.jpg",
       "name": "비알레띠 모카 익스프레스 3컵",
       "nameSub": "클래식 · 가스/전기레인지",
       "brand": "비알레띠(BIALETTI)",
@@ -279,6 +289,7 @@
     },
     {
       "id": "breville-bambino-plus",
+      "image": "assets/images/products/breville-bambino-plus.jpg",
       "name": "브레빌 밤비노 플러스",
       "nameSub": "반자동 에스프레소 머신",
       "brand": "브레빌(BREVILLE)",
@@ -306,6 +317,7 @@
     },
     {
       "id": "hario-v60-filter",
+      "image": "assets/images/products/hario-v60-filter.jpg",
       "name": "하리오 V60 종이필터 02",
       "nameSub": "100매 · 표백",
       "brand": "하리오(HARIO)",
@@ -333,6 +345,7 @@
     },
     {
       "id": "kalita-wave-filter",
+      "image": "assets/images/products/kalita-wave-filter.jpg",
       "name": "칼리타 웨이브 필터 185",
       "nameSub": "100매 · 바닥 평평형",
       "brand": "칼리타(KALITA)",
@@ -360,6 +373,7 @@
     },
     {
       "id": "hario-grinder-cleaner",
+      "image": "assets/images/products/hario-grinder-cleaner.jpg",
       "name": "하리오 그라인더 클리너",
       "nameSub": "건식 세정제 · 곡물 기반",
       "brand": "하리오(HARIO)",
@@ -387,6 +401,7 @@
     },
     {
       "id": "urban-airscape",
+      "image": "assets/images/products/urban-airscape.jpg",
       "name": "어반 에어스케이프 원두 보관통",
       "nameSub": "스몰 · 공기 배출 뚜껑",
       "brand": "어반(URBAN)",
@@ -414,6 +429,7 @@
     },
     {
       "id": "starbucks-house-blend",
+      "image": "assets/images/products/starbucks-house-blend.jpg",
       "name": "스타벅스 하우스 블렌드 원두",
       "nameSub": "1.13kg 홀빈 · 중배전",
       "brand": "스타벅스(STARBUCKS)",

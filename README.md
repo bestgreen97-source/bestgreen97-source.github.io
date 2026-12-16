@@ -11,6 +11,7 @@ assets/products.json       상품 데이터 (여기만 고치면 사이트에 �
 assets/today-deal.json     오늘의 픽 (상품 id + 한 줄 헤드라인)
 assets/styles.css          디자인 (크림·에스프레소 브라운·로스팅 오렌지)
 assets/app.js              카테고리 · 검색 · 오늘의 픽 렌더링
+assets/images/products/    상품별 실제 제품 사진 (600x600, 파일명 = 상품 id).jpg
 .nojekyll                  GitHub Pages의 Jekyll 처리 생략
 ```
 
@@ -38,6 +39,7 @@ assets/app.js              카테고리 · 검색 · 오늘의 픽 렌더링
 | 필드 | 설명 |
 | --- | --- |
 | `id` | 고유값. `오늘의 픽`에서 이 값으로 상품을 가리킵니다 |
+| `image` | 카드·오늘의 픽에 쓰는 제품 사진 경로 (`assets/images/products/{id}.jpg`) |
 | `name` / `nameSub` | 제품명 / 모델·규격 |
 | `brand` | 브랜드 |
 | `category` | `dripper` `grinder` `kettle` `filter` `bean` 중 하나 |
