@@ -148,6 +148,93 @@
       "priceBand": "3~5만원대"
     },
     {
+      "id": "hario-switch",
+      "image": "assets/images/products/hario-switch.jpg",
+      "name": "하리오 스위치 드리퍼",
+      "nameSub": "SSD-200-B · 200ml · 침출식",
+      "brand": "하리오(HARIO)",
+      "category": "dripper",
+      "badge": {
+        "label": "딸깍 한 번에 침출",
+        "tone": "orange"
+      },
+      "summary": "스위치를 닫으면 침출, 열면 드립. 한 드리퍼로 두 가지 맛을 냅니다.",
+      "reason": "스위치로 물이 빠지는 시점을 정하는 침출식 드리퍼입니다. 물을 붓고 원하는 시간만큼 담가 두었다가 스위치를 열면, 붓는 속도에 맛이 크게 흔들리지 않아 처음이어도 진하고 단맛 있는 한 잔을 안정적으로 내릴 수 있습니다.",
+      "checkpoints": [
+        "200ml는 1~2잔(한 잔 약 200ml) 기준입니다. 두 잔을 넉넉히 내리려면 360ml(SSD-360)를 보세요.",
+        "유리 드리퍼가 들어 있어 예열이 필요합니다. 먼저 뜨거운 물로 헹궈 두세요.",
+        "V60 02 사이즈 필터를 씁니다. 쓰고 있는 V60 필터가 있다면 그대로 함께 쓸 수 있습니다.",
+        "스위치 틈에 원두 가루가 끼기 쉬우니 분해해 헹궈 주세요."
+      ],
+      "tags": [
+        "침출식",
+        "스위치",
+        "SSD-200",
+        "1~2잔"
+      ],
+      "featured": true,
+      "coupangUrl": "https://link.coupang.com/a/jwbkbCdRx6",
+      "priceBand": "2~3만원대"
+    },
+    {
+      "id": "mr-clever-dripper",
+      "image": "assets/images/products/mr-clever-dripper.jpg",
+      "name": "미스터클레버 드리퍼 대 (L)",
+      "nameSub": "530ml · 3~4인용 · 브라운",
+      "brand": "미스터클레버(Mr. CLEVER)",
+      "category": "dripper",
+      "badge": {
+        "label": "실패 없는 침출식",
+        "tone": "green"
+      },
+      "summary": "담가 두고 한 번에 빠지는 침출식 드리퍼, 서버 없이 잔에 바로 받습니다.",
+      "reason": "미스터클레버는 국내에서 가장 널리 쓰이는 침출식 드리퍼입니다. 뚜껑을 닫고 원하는 시간만큼 담가 두었다가 받치면 붓는 속도와 상관없이 균일한 맛이 나옵니다. 대(530ml)는 3~4인용이라 가족이 함께 마시기 좋고, 플라스틱이라 가볍고 예열 부담도 적습니다.",
+      "checkpoints": [
+        "대(L)는 530ml·3~4인용, 소(S)는 1~2인용입니다. 크기를 꼭 확인하세요.",
+        "드리퍼 아래에 받을 서버나 컵이 따로 필요합니다. 바닥이 넓은 컵이 편합니다.",
+        "뚜껑을 닫아 담가 두는 시간은 2~3분이 기준입니다. 처음엔 2분에서 시작해 보세요.",
+        "투명 플라스틱은 오래 쓰면 색이 배니 사용 후 바로 헹구고, 가끔 베이킹소다물에 담가 주세요."
+      ],
+      "tags": [
+        "침출식",
+        "3~4인용",
+        "530ml",
+        "플라스틱"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbmmrNvlQ",
+      "priceBand": "2~3만원대"
+    },
+    {
+      "id": "kono-meimon",
+      "image": "assets/images/products/kono-meimon.jpg",
+      "name": "코노 명문 드리퍼 2인용 100주년 기념",
+      "nameSub": "거봉 퍼플 · 2인용 · 한정판",
+      "brand": "코노(KONO)",
+      "category": "dripper",
+      "badge": {
+        "label": "한정 컬러",
+        "tone": "orange"
+      },
+      "summary": "골이 수직에 가까운 원뿔로 물의 흐름을 제어하는 KONO 명문 드리퍼의 100주년 한정판.",
+      "reason": "코노는 1925년부터 이어 온 일본 드리퍼 브랜드입니다. 명문 드리퍼는 골이 거의 수직으로 내려가 물이 빨리 빠지지 않아, 물을 천천히 부으며 진하고 감칠맛을 끌어올리는 방식에 잘 맞습니다. 100주년 기념 거봉(퍼플) 한정 컬러라 눈에도 좋습니다.",
+      "checkpoints": [
+        "2인용은 1~2잔용입니다. 세 명 이상 자주 내리면 3~4인용(MD-41)을 보세요.",
+        "코노 전용 필터가 가장 잘 맞고, 일반 원뿔형 필터도 쓸 수 있습니다.",
+        "골이 깊어 물을 가운데에 천천히 부어야 합니다. 구즈넥 포트가 있으면 편합니다.",
+        "한정판이라 재고가 있을 때만 판매됩니다. 품절 시 기본 투명색으로 찾아보세요."
+      ],
+      "tags": [
+        "드리퍼",
+        "2인용",
+        "한정판",
+        "코노"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbnJ1KmD6",
+      "priceBand": "2~3만원대"
+    },
+    {
       "id": "timemore-c3-esp",
       "image": "assets/images/products/timemore-c3-esp.jpg",
       "name": "타임모어 C3 ESP 핸드밀",
@@ -232,6 +319,92 @@
       "priceBand": "40만원대"
     },
     {
+      "id": "comandante-c40-mk4",
+      "image": "assets/images/products/comandante-c40-mk4.jpg",
+      "name": "코만단테 C40 MK4 핸드밀",
+      "nameSub": "블랙 · MK4 · 스테인리스 버",
+      "brand": "코만단테(COMANDANTE)",
+      "category": "grinder",
+      "badge": {
+        "label": "핸드밀의 기준",
+        "tone": "dark"
+      },
+      "summary": "한 잔을 가장 정교하게 갈아내는, 핸드밀이면 이걸로 끝내는 모델.",
+      "reason": "코만단테 C40은 핸드드립·에스프레소 모두에서 분쇄 편차가 적어 세계적으로 가장 많이 쓰이는 핸드밀입니다. MK4는 4세대 개량판으로 그립과 분쇄 효율이 좋아졌습니다. 비싸지만 좋은 핸드밀 하나면 원두 맛의 기준이 잡힙니다.",
+      "checkpoints": [
+        "가격이 부담스럽다면 타임모어 C3 ESP로 시작해 볼 수 있습니다. 다만 맛의 차이가 확실히 느껴지는 구간입니다.",
+        "MK4·MK3 구분과 정품 여부, 정품 보증·A/S 조건을 판매처에서 확인하세요.",
+        "한 번에 20g 안팎을 갈기 좋습니다. 하루 여러 잔이면 전동 그라인더가 더 편합니다.",
+        "분쇄 날 청소는 한 달에 한 번 세정제나 마른 브러시로 해 주세요."
+      ],
+      "tags": [
+        "핸드밀",
+        "코만단테",
+        "정밀 분쇄",
+        "프리미엄"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbs4lsNEa",
+      "priceBand": "30~40만원대"
+    },
+    {
+      "id": "baratza-encore",
+      "image": "assets/images/products/baratza-encore.jpg",
+      "name": "바라짜 엔코 전동 그라인더",
+      "nameSub": "엔코 블랙 · ZCG485BLK5CSK1A",
+      "brand": "바라짜(BARATZA)",
+      "category": "grinder",
+      "badge": {
+        "label": "전동의 기본기",
+        "tone": "green"
+      },
+      "summary": "핸드드립부터 드립커피까지, 하루 여러 잔이면 결국 찾게 되는 전동 그라인더.",
+      "reason": "바라짜 엔코는 40단계 조절과 스테인리스 버로 오랜 기간 균일한 분쇄를 보여 주는 전동 그라인더입니다. 핸드드립·모카포트·드립커피까지 두루 커버해 하루 두 잔 이상 갈아야 하는 집에 잘 맞고, 펠로우 오드보다 저렴하면서 관리도 단순합니다.",
+      "checkpoints": [
+        "에스프레소용 미세 분쇄는 전용 모델(엔코 ESP)이나 별도 세팅이 필요합니다. 핸드드립 위주라면 엔코가 맞습니다.",
+        "국내 정품 모델(ZCG485BLK5CSK1A)인지, 220V인지 확인하세요.",
+        "소리가 있으니 이른 아침에 쓸 때는 가족과 시간을 정해 두면 좋습니다.",
+        "콩 통은 200g 안팎만 채우고, 한 달에 한 번 버를 청소합니다."
+      ],
+      "tags": [
+        "전동 그라인더",
+        "핸드드립",
+        "바라짜"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbt3njdiC",
+      "priceBand": "20~30만원대"
+    },
+    {
+      "id": "breville-smart-grinder-pro",
+      "image": "assets/images/products/breville-smart-grinder-pro.jpg",
+      "name": "브레빌 스마트 그라인더 프로",
+      "nameSub": "BCG820BTR · 블랙 트러플",
+      "brand": "브레빌(BREVILLE)",
+      "category": "grinder",
+      "badge": {
+        "label": "에스프레소까지",
+        "tone": "orange"
+      },
+      "summary": "60단계 조절과 디지털 타이머로, 에스프레소 머신 옆에 두는 전동 그라인더.",
+      "reason": "에스프레소부터 프렌치프레스까지 한 대로 커버하는 전동 그라인더입니다. 60단계 분쇄도와 화면에 숫자로 잡히는 추출 시간 덕분에, 원두를 바꿔도 설정을 쉽게 다시 잡을 수 있습니다. 브레빌 밤비노 플러스와 함께 두기 좋은 조합입니다.",
+      "checkpoints": [
+        "핸드드립만 한다면 이 예산을 원두나 머신에 더 쓰는 편이 낫습니다.",
+        "국내 정품과 220V 여부, 브레빌 코리아 A/S 가능 여부를 확인하세요.",
+        "높이가 39cm 안팎이라 조리대 위 공간을 미리 재어 보세요.",
+        "분쇄 후 남은 가루를 털어내고, 한 달에 한 번 콩 통과 버를 청소합니다."
+      ],
+      "tags": [
+        "전동 그라인더",
+        "에스프레소",
+        "60단계",
+        "브레빌"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbu45igeG",
+      "priceBand": "40~50만원대"
+    },
+    {
       "id": "fellow-stagg-ekg",
       "image": "assets/images/products/fellow-stagg-ekg.jpg",
       "name": "펠로우 스태그 EKG 전기포트",
@@ -314,6 +487,151 @@
       "coupangUrl": "https://link.coupang.com/a/ju01TgvmNg",
       "featured": false,
       "priceBand": "50~70만원대"
+    },
+    {
+      "id": "bruista-artisan-pro",
+      "image": "assets/images/products/bruista-artisan-pro.jpg",
+      "name": "브뤼스타 아티산 전기 드립포트 Pro",
+      "nameSub": "600ml · 모던화이트 · 온도 조절",
+      "brand": "브뤼스타(BREWISTA)",
+      "category": "kettle",
+      "badge": {
+        "label": "온도조절의 정석",
+        "tone": "orange"
+      },
+      "summary": "600ml 전용 드립포트, 온도 조절과 보온으로 매일 같은 한 잔을 만듭니다.",
+      "reason": "펠로우 스태그 EKG와 함께 핸드드립용 전기포트의 양대 선택지입니다. 모던화이트에 우드 손잡이 조합이 주방에 잘 어울리고, 원하는 온도로 물을 데운 뒤 보온이 되어 두 번째 잔도 같은 온도로 내릴 수 있습니다. 600ml는 1~2잔 내리기에 알맞습니다.",
+      "checkpoints": [
+        "600ml라 두 잔 이상 내리면 물을 한 번 더 끓여야 합니다. 손님이 자주 오면 0.8~1L 모델을 보세요.",
+        "온도 조절 모델인지(아티산·Pro 라인), 몇 도 단위로 맞춰지는지 확인하세요.",
+        "220V 국내 정품인지, 보온 시간과 자동 전원 차단 기능을 확인하세요.",
+        "주둥이가 가늘어 내부 세척 솔을 함께 두면 관리가 편합니다."
+      ],
+      "tags": [
+        "온도 조절",
+        "구즈넥",
+        "600ml",
+        "브뤼스타"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbdZYdaPQ",
+      "priceBand": "10~20만원대"
+    },
+    {
+      "id": "timemore-fish-smart",
+      "image": "assets/images/products/timemore-fish-smart.jpg",
+      "name": "타임모어 피쉬 스마트 전기 드립포트",
+      "nameSub": "표준버전 · 600ml · 블랙",
+      "brand": "타임모어(TIMEMORE)",
+      "category": "kettle",
+      "badge": {
+        "label": "가성비 스마트",
+        "tone": "green"
+      },
+      "summary": "600ml 표준버전, 온도를 숫자로 맞추고 보온하는 가성비 스마트 드립포트.",
+      "reason": "타임모어는 그라인더·저울로 익숙한 브랜드입니다. 피쉬 스마트는 온도 설정과 보온을 지원하면서 가격을 낮춘 모델로, 펠로우 스태그 EKG·브뤼스타 아티산이 부담스러울 때 현실적인 대안입니다. 600ml는 1~2잔 분량이고, 블랙 바디에 디지털 표시창이 있습니다.",
+      "checkpoints": [
+        "이 연결 상품은 쿠팡글로벌 상품입니다. 도착까지 로켓배송보다 시간이 더 걸릴 수 있습니다.",
+        "표준버전과 프로 버전이 있습니다. 용량·온도 범위·보온 시간을 비교해 고르세요.",
+        "600ml라 두 잔 내리면 여유가 적습니다. 하루 두 잔 이상이면 800ml급을 보세요.",
+        "220V 호환과 플러그 규격, A/S 조건을 판매처에서 확인하세요."
+      ],
+      "tags": [
+        "온도 조절",
+        "구즈넥",
+        "가성비",
+        "600ml"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbfMynuo0",
+      "priceBand": "7~8만원대"
+    },
+    {
+      "id": "hartmann-handdrip",
+      "image": "assets/images/products/hartmann-handdrip.jpg",
+      "name": "하트만 핸드드립 온도조절 전기포트",
+      "nameSub": "600ml · 온도 조절 · 보온",
+      "brand": "하트만(HARTMANN)",
+      "category": "kettle",
+      "badge": {
+        "label": "입문용 온도조절",
+        "tone": "dark"
+      },
+      "summary": "6만원대에 온도 조절과 보온까지, 핸드드립을 처음 시작할 때의 현실적인 선택.",
+      "reason": "온도 조절 전기포트의 진입 장벽을 낮춘 국내 브랜드 제품입니다. 600ml 용량에 온도 설정과 보온 기능이 있어 물온도를 바꿔 가며 원두를 비교해 보기에 충분하고, 디지털 표시창으로 지금 몇 도인지 바로 볼 수 있습니다.",
+      "checkpoints": [
+        "600ml는 1~2잔 분량입니다. 세 잔 이상 내리려면 물을 다시 채워야 합니다.",
+        "모델명(HWK-H5618 등)과 220V 국내 정품, A/S 기간을 확인하세요.",
+        "배전·중배전·강배전에 맞춰 온도를 나눠 써 보세요.",
+        "보온 시간은 모델마다 다릅니다. 자동 전원 차단 기능이 있는지 표기를 보세요."
+      ],
+      "tags": [
+        "온도 조절",
+        "구즈넥",
+        "입문",
+        "600ml"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbietKsJW",
+      "priceBand": "5~6만원대"
+    },
+    {
+      "id": "bialetti-brikka-new-4",
+      "image": "assets/images/products/bialetti-brikka-new-4.jpg",
+      "name": "비알레띠 뉴브리카 모카포트 4컵",
+      "nameSub": "뉴브리카 · 4컵 · 크레마 밸브",
+      "brand": "비알레띠(BIALETTI)",
+      "category": "kettle",
+      "badge": {
+        "label": "크레마 있는 모카포트",
+        "tone": "orange"
+      },
+      "summary": "압력 밸브가 거품(크레마)을 살려 주는, 모카포트의 업그레이드판.",
+      "reason": "모카 익스프레스와 다른 모델로, 뉴브리카는 크레마 밸브가 있어 추출할 때 거품이 올라와 에스프레소에 가까운 맛을 냅니다. 4컵은 에스프레소 잔 기준 4잔으로, 머그컵으로 마시면 1~2잔 분량입니다.",
+      "checkpoints": [
+        "4컵은 에스프레소 잔 기준입니다. 머그컵으로는 1~2잔 분량으로 봅니다.",
+        "가스·전기·하이라이트에서 쓸 수 있지만 인덕션은 전용 모델이어야 합니다.",
+        "크레마 밸브가 오염되면 물로만 헹구고 세제와 식기세척기는 피하세요.",
+        "분쇄도는 핸드드립보다 곱게, 에스프레소보다는 조금 굵게 맞춥니다."
+      ],
+      "tags": [
+        "모카포트",
+        "크레마",
+        "4컵",
+        "가스·전기레인지"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbpdsgZZk",
+      "priceBand": "6~7만원대"
+    },
+    {
+      "id": "bialetti-venus-induction",
+      "image": "assets/images/products/bialetti-venus-induction.jpg",
+      "name": "비알레띠 뉴 비너스 모카포트 6컵",
+      "nameSub": "인덕션 · 스테인리스 · 6컵",
+      "brand": "비알레띠(BIALETTI)",
+      "category": "kettle",
+      "badge": {
+        "label": "인덕션 OK",
+        "tone": "green"
+      },
+      "summary": "인덕션에서도 쓰는 스테인리스 모카포트, 6컵으로 온 가족 한 번에.",
+      "reason": "알루미늄 모카포트는 인덕션에 올릴 수 없습니다. 비너스는 몸체 전체가 스테인리스라 인덕션·하이라이트·가스 어디서든 쓸 수 있고, 산에 강해 자주 씻어도 부담이 적습니다. 6컵은 2~3인분을 한 번에 내리기 좋습니다.",
+      "checkpoints": [
+        "6컵은 에스프레소 잔 기준입니다. 머그컵으로는 2~3잔 분량으로 봅니다.",
+        "스테인리스 모델도 분쇄도는 핸드드립보다 곱게, 에스프레소보다는 굵게 맞춥니다.",
+        "인덕션에서 쓸 때는 바닥 지름이 화구와 맞는지 확인하세요.",
+        "손잡이는 뜨거워지니 물기 없는 행주나 장갑을 두고 쓰세요."
+      ],
+      "tags": [
+        "모카포트",
+        "인덕션",
+        "스테인리스",
+        "6컵"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbDB0xLNs",
+      "priceBand": "5~6만원대"
     },
     {
       "id": "hario-v60-filter",
@@ -454,6 +772,96 @@
       "coupangUrl": "https://link.coupang.com/a/ju07z3I36y",
       "featured": false,
       "priceBand": "2~3만원대"
+    },
+    {
+      "id": "fritz-old-dog",
+      "image": "assets/images/products/fritz-old-dog.jpg",
+      "name": "프릳츠 올드독 원두",
+      "nameSub": "200g 홀빈 · 블렌드",
+      "brand": "프릳츠(FRITZ)",
+      "category": "bean",
+      "badge": {
+        "label": "스페셜티 입문 블렌드",
+        "tone": "orange"
+      },
+      "summary": "서울 스페셜티 로스터리 프릳츠의 대표 블렌드, 밸런스 좋은 데일리 한 잔.",
+      "reason": "프릳츠의 시그니처 올드독은 고소함과 단맛, 은은한 산미가 고르게 잡힌 블렌드입니다. 핸드드립으로 내리면 단맛이 또렷하고 우유를 넣어도 맛이 살아 있어 아침 한 잔으로 무난합니다. 200g 소포장이라 개봉 후 신선하게 마시기 좋습니다.",
+      "checkpoints": [
+        "200g은 하루 한두 잔 기준 1~2주 분량입니다. 자주 마시면 500g을 찾으세요.",
+        "홀빈·분쇄 중 고를 수 있으면 홀빈을 권합니다. 그라인더가 없다면 드립용 분쇄로 주문하세요.",
+        "로스팅 날짜가 표기된 상품인지 확인하고, 개봉 후에는 밀폐해 서늘한 곳에 두세요.",
+        "산미가 거의 없는 진한 원두를 찾는다면 다크 로스트나 스타벅스 하우스 블렌드를 보세요."
+      ],
+      "tags": [
+        "원두",
+        "홀빈",
+        "200g",
+        "블렌드",
+        "프릳츠"
+      ],
+      "featured": true,
+      "coupangUrl": "https://link.coupang.com/a/jwbxiQrJvg",
+      "priceBand": "1~2만원대"
+    },
+    {
+      "id": "terarosa-gangneung-blend",
+      "image": "assets/images/products/terarosa-gangneung-blend.jpg",
+      "name": "테라로사 강릉 블렌드 원두",
+      "nameSub": "250g 홀빈 · 강릉 블렌드",
+      "brand": "테라로사(TERAROSA)",
+      "category": "bean",
+      "badge": {
+        "label": "강릉의 대표 블렌드",
+        "tone": "dark"
+      },
+      "summary": "강릉 안목 커피거리의 테라로사가 내놓은, 필터 커피에 맞춘 대표 블렌드.",
+      "reason": "테라로사는 강릉에서 시작한 국내 대표 로스터리입니다. 강릉 블렌드는 브라질·과테말라·인도네시아 원두를 고르게 섞어 밝은 과일 향과 단맛, 고소함의 균형을 맞췄습니다. 핸드드립으로 내리면 깔끔하면서도 부드러운 한 잔이 나옵니다.",
+      "checkpoints": [
+        "250g 홀빈 기준입니다. 분쇄 여부 등 옵션을 주문 전에 확인하세요.",
+        "로스팅 날짜와 유통기한을 확인하고, 개봉 후 2~3주 안에 드세요.",
+        "중배전 정도의 밸런스라 핸드드립·모카포트 모두 무난합니다.",
+        "원두를 바꿔 담을 때는 보관통을 깨끗이 씻어 말린 뒤 담으세요."
+      ],
+      "tags": [
+        "원두",
+        "홀빈",
+        "250g",
+        "블렌드",
+        "테라로사"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbyu4yfng",
+      "priceBand": "1~2만원대"
+    },
+    {
+      "id": "gomgom-ethiopia-yirgacheffe",
+      "image": "assets/images/products/gomgom-ethiopia-yirgacheffe.jpg",
+      "name": "곰곰 에티오피아 예가체프 원두",
+      "nameSub": "500g 홀빈 · G2 · 싱글 오리진",
+      "brand": "곰곰(GOMGOM)",
+      "category": "bean",
+      "badge": {
+        "label": "가성비 싱글 오리진",
+        "tone": "green"
+      },
+      "summary": "꽃향과 산미를 2만원 안쪽으로, 입문용 싱글 오리진 홀빈 500g.",
+      "reason": "에티오피아 예가체프 G2는 꽃향과 시트러스 같은 산미가 특징인 대표 싱글 오리진입니다. 곰곰은 같은 원두를 500g에 2만원 안쪽으로 내놓아, 산미 있는 원두를 부담 없이 자주 마셔 보기에 좋습니다. 핸드드립으로 밝고 향긋한 한 잔이 나옵니다.",
+      "checkpoints": [
+        "산미가 부담스럽다면 중배전 이상이나 블렌드부터 시작하세요.",
+        "500g은 개봉 후 3~4주 안에 마시기 좋은 양입니다. 소분해 밀폐 보관하세요.",
+        "홀빈·분쇄 옵션을 확인하고, 핸드드립은 중간 굵기로 갈아 주세요.",
+        "로스팅 날짜가 표기된 상품인지 확인하세요."
+      ],
+      "tags": [
+        "원두",
+        "홀빈",
+        "500g",
+        "싱글 오리진",
+        "에티오피아"
+      ],
+      "featured": false,
+      "coupangUrl": "https://link.coupang.com/a/jwbzTOZFZI",
+      "priceBand": "1~2만원대"
     }
   ]
 }
