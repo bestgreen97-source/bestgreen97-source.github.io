@@ -481,17 +481,22 @@
       bind();
 
       // 가이드 페이지 등에서 #p-상품ID 로 들어오면 렌더 뒤 해당 상품 카드로 이동한다.
-      if (location.hash && location.hash.indexOf("#p-") === 0) {
+      function scrollToProductHash() {
+        if (!location.hash || location.hash.indexOf("#p-") !== 0) return;
         var target = document.getElementById(location.hash.slice(1));
-        if (target) {
-          target.scrollIntoView({ block: "center" });
-          target.style.outline = "2px solid rgba(192,99,42,.45)";
-          target.style.outlineOffset = "4px";
-          setTimeout(function () {
-            target.style.outline = "none";
-          }, 2200);
-        }
+        if (!target) return;
+        target.scrollIntoView({ block: "center" });
+        target.style.outline = "2px solid rgba(192,99,42,.45)";
+        target.style.outlineOffset = "4px";
+        setTimeout(function () {
+          target.style.outline = "none";
+        }, 2200);
       }
+      scrollToProductHash();
+      window.addEventListener("hashchange", scrollToProductHash);
+      window.addEventListener("pageshow", function (e) {
+        if (e.persisted) scrollToProductHash();
+      });
     })
     .catch(fail);
 })();
