@@ -1137,13 +1137,15 @@ a {
 
 .guide-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
   counter-reset: step;
 }
 
 .guide {
   position: relative;
+  display: flex;
+  flex-direction: column;
   padding: 26px 24px 24px;
   border: 1px solid var(--line-soft);
   border-radius: var(--radius);
@@ -1174,6 +1176,28 @@ a {
   color: var(--muted);
   font-size: 0.9rem;
   line-height: 1.75;
+}
+
+.guide-link {
+  border-color: rgba(192, 99, 42, 0.32);
+  background: rgba(255, 252, 247, 0.85);
+}
+
+.guide-link h3 a:hover {
+  color: var(--orange);
+}
+
+.guide-more {
+  margin-top: auto;
+  padding-top: 14px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--orange);
+}
+
+.guide-more:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .guide-note {
@@ -1309,6 +1333,9 @@ a {
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 40px;
+  }
+  .guide-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .hero-art {
     aspect-ratio: 16 / 9;
