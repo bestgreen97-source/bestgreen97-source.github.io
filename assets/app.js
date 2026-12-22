@@ -178,6 +178,9 @@
   }
 
   /* ---------- 렌더: 카드 ---------- */
+  var AFFILIATE_NOTE =
+    "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.";
+
   // 카드 안 쿠팡 CTA 버튼(접힌 상태 상단 card_top · 펼침 내부 하단 card_detail)
   function ctaLinkHtml(p, position) {
     var sponsored = isPartner(p.coupangUrl) ? " sponsored" : "";
@@ -260,7 +263,7 @@
       '<div class="card-cta">' +
       ctaLinkHtml(p, "card_top") +
       "</div>" +
-      (target ? '<p class="affiliate-note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>' : "") +
+      (target ? '<p class="affiliate-note">' + AFFILIATE_NOTE + "</p>" : "") +
       '<details class="disclose">' +
       "<summary>선택 이유 · 구매 전 체크포인트" +
       '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>' +
@@ -275,6 +278,9 @@
       '<div class="card-cta card-cta-detail">' +
       ctaLinkHtml(p, "card_detail") +
       "</div>" +
+      (target
+        ? '<p class="affiliate-note affiliate-note-detail">' + AFFILIATE_NOTE + "</p>"
+        : "") +
       "</div></details>" +
       "</div></article>"
     );

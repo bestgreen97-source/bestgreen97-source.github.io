@@ -1285,26 +1285,34 @@ a {
 
 .affiliate-note {
   margin: 10px 0 0;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
+  font-weight: 500;
   line-height: 1.65;
-  color: var(--muted);
+  color: #5a4636;
 }
 
-.card-cta .affiliate-note {
-  margin-top: 9px;
-  font-size: 0.68rem;
-  color: #8a7462;
-}
-
-.card-body > .affiliate-note {
+.card-body > .affiliate-note,
+.disclose-inner .affiliate-note {
   margin: 8px 0 0;
-  font-size: 0.68rem;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(192, 99, 42, 0.07);
+  font-size: 0.8rem;
+  font-weight: 500;
   line-height: 1.6;
-  color: #8a7462;
+  color: #54402f;
+}
+
+.disclose-inner .affiliate-note {
+  margin-top: 10px;
 }
 
 .today-card .affiliate-note {
-  color: rgba(255, 245, 235, 0.72);
+  margin-top: 14px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.65;
+  color: rgba(255, 245, 235, 0.94);
 }
 
 .footer-meta {
