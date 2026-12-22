@@ -109,6 +109,29 @@
     return !!url && url.indexOf("link.coupang.com") !== -1;
   }
 
+  /* ---------- GA4 전환 이벤트 ---------- */
+  // 카드 펼침(일반 카드 summary · 오늘의 픽 버튼 · #p- 해시 진입)에서 모두 사용한다.
+  function trackViewItem(prod) {
+    if (!prod || typeof window.gtag !== "function") return;
+    window.gtag("event", "view_item", {
+      items: [{ item_id: prod.id, item_name: prod.name, item_category: prod.category }]
+    });
+  }
+
+  // 가이드 페이지에서 #p- 링크로 넘어오며 저장한 유입 출처(없으면 빈 문자열)
+  function guideSource() {
+    try {
+      return sessionStorage.getItem("guide_source") || "";
+    } catch (e) {
+      return "";
+    }
+  }
+
+  function priceCheckedNote() {
+    var updated = (DATA && DATA.siteUpdated) || "";
+    return updated ? updated + " 기준 · 변동 가능" : "";
+  }
+
   /* ---------- 필터 ---------- */
   function productMatches(p) {
     if (state.cat !== "all" && p.category !== state.cat) return false;
@@ -155,6 +178,28 @@
   }
 
   /* ---------- 렌더: 카드 ---------- */
+  // 카드 안 쿠팡 CTA 버튼(접힌 상태 상단 card_top · 펼침 내부 하단 card_detail)
+  function ctaLinkHtml(p, position) {
+    var sponsored = isPartner(p.coupangUrl) ? " sponsored" : "";
+    return (
+      '<a class="btn" data-coupang-click="' +
+      esc(position) +
+      '" data-product-id="' +
+      esc(p.id) +
+      '" data-product-name="' +
+      esc(p.name) +
+      '" data-category="' +
+      esc(p.category) +
+      '" href="' +
+      esc(p.coupangUrl) +
+      '" target="_blank" rel="noopener noreferrer' +
+      sponsored +
+      '" aria-label="' +
+      esc(p.name) +
+      ' 쿠팡에서 가격 확인 (새 창)">쿠팡에서 가격 확인 →</a>'
+    );
+  }
+
   function cardHtml(p) {
     var badge = p.badge
       ? '<span class="badge ' +
@@ -177,6 +222,7 @@
       .join("");
 
     var target = isPartner(p.coupangUrl) ? " sponsored" : "";
+    var checked = priceCheckedNote();
 
     return (
       '<article class="card reveal" id="p-' +
@@ -201,11 +247,20 @@
       esc(p.name) +
       (p.nameSub ? '<span class="name-sub">' + esc(p.nameSub) + "</span>" : "") +
       "</h3>" +
-      (p.priceBand ? '<p class="price-band">대략 ' + esc(p.priceBand) + '</p>' : "") +
+      (p.priceBand
+        ? '<p class="price-band">대략 ' +
+          esc(p.priceBand) +
+          (checked ? ' <span class="price-checked">' + esc(checked) + "</span>" : "") +
+          "</p>"
+        : "") +
       '<p class="summary">' +
       esc(p.summary) +
       "</p>" +
       (tags ? '<ul class="tags">' + tags + "</ul>" : "") +
+      '<div class="card-cta">' +
+      ctaLinkHtml(p, "card_top") +
+      "</div>" +
+      (target ? '<p class="affiliate-note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>' : "") +
       '<details class="disclose">' +
       "<summary>선택 이유 · 구매 전 체크포인트" +
       '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>' +
@@ -216,24 +271,11 @@
       "</p>" +
       "<h4>구매 전 체크포인트</h4><ul>" +
       checks +
-      "</ul></div></details>" +
-      '<div class="card-cta">' +
-      '<a class="btn" data-coupang-click="card" data-product-id="' +
-      esc(p.id) +
-      '" data-product-name="' +
-      esc(p.name) +
-      '" data-category="' +
-      esc(p.category) +
-      '" href="' +
-      esc(p.coupangUrl) +
-      '" target="_blank" rel="noopener noreferrer' +
-      target +
-      '" aria-label="' +
-      esc(p.name) +
-      ' 쿠팡에서 보기 (새 창)">쿠팡에서 보기' +
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></svg>' +
-      "</a></div>" +
-      (target ? '<p class="affiliate-note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>' : "") +
+      "</ul>" +
+      '<div class="card-cta card-cta-detail">' +
+      ctaLinkHtml(p, "card_detail") +
+      "</div>" +
+      "</div></details>" +
       "</div></article>"
     );
   }
@@ -314,13 +356,17 @@
     $("#todayHeadline").textContent = headline;
     $("#todayProduct").innerHTML =
       "<span>" + esc(catLabel(pick.category)) + "</span>" + esc(pick.name);
+    var todayChecked = priceCheckedNote();
+    $("#todayPrice").textContent =
+      (pick.priceBand ? "대략 " + pick.priceBand : "") +
+      (todayChecked ? (pick.priceBand ? " · " : "") + todayChecked : "");
     $("#todaySummary").textContent = note;
 
     var cta = $("#todayCta");
     cta.href = pick.coupangUrl;
     cta.target = "_blank";
     cta.rel = "noopener noreferrer" + (isPartner(pick.coupangUrl) ? " sponsored" : "");
-    cta.setAttribute("aria-label", pick.name + " 쿠팡에서 보기 (새 창)");
+    cta.setAttribute("aria-label", pick.name + " 쿠팡에서 가격 확인 (새 창)");
     cta.dataset.coupangClick = "today";
     cta.dataset.productId = pick.id;
     cta.dataset.productName = pick.name;
@@ -340,6 +386,7 @@
       if (!card) return;
       var details = $("details", card);
       if (details) details.open = true;
+      trackViewItem(pick);
       card.scrollIntoView({ behavior: "smooth", block: "center" });
       card.style.outline = "2px solid rgba(192,99,42,.45)";
       card.style.outlineOffset = "4px";
@@ -362,30 +409,30 @@
           item_name: link.dataset.productName || "",
           item_category: link.dataset.category || ""
         };
+        var position = link.dataset.coupangClick || "card";
         window.gtag("event", "select_item", {
-          item_list_name: link.dataset.coupangClick || "card",
+          item_list_name: position,
           items: [item]
         });
-        window.gtag("event", "coupang_click", {
+        var clickPayload = {
           product_id: item.item_id,
           product_name: item.item_name,
           category: item.item_category,
-          cta_position: link.dataset.coupangClick || "card"
-        });
+          cta_position: position
+        };
+        var source = guideSource();
+        if (source) clickPayload.guide_source = source;
+        window.gtag("event", "coupang_click", clickPayload);
         return;
       }
       var summary = e.target.closest(".card details.disclose > summary");
-      if (summary && typeof window.gtag === "function") {
+      if (summary) {
         var card = summary.closest(".card");
         var details = summary.parentElement;
         if (card && details && !details.open) {
           var pid = (card.id || "").replace(/^p-/, "");
           var prod = (DATA.products || []).filter(function (p) { return p.id === pid; })[0];
-          if (prod) {
-            window.gtag("event", "view_item", {
-              items: [{ item_id: prod.id, item_name: prod.name, item_category: prod.category }]
-            });
-          }
+          trackViewItem(prod);
         }
       }
     });
@@ -480,11 +527,19 @@
       renderToday(res[1]);
       bind();
 
-      // 가이드 페이지 등에서 #p-상품ID 로 들어오면 렌더 뒤 해당 상품 카드로 이동한다.
+      // 가이드 페이지 등에서 #p-상품ID 로 들어오면 렌더 뒤 해당 상품 카드로 이동하고,
+      // 카드를 펼친 뒤 view_item 을 발화한다.
       function scrollToProductHash() {
         if (!location.hash || location.hash.indexOf("#p-") !== 0) return;
         var target = document.getElementById(location.hash.slice(1));
         if (!target) return;
+        var pid = location.hash.slice(3);
+        var details = target.querySelector("details.disclose");
+        if (details && !details.open) {
+          details.open = true;
+          var prod = (DATA.products || []).filter(function (p) { return p.id === pid; })[0];
+          trackViewItem(prod);
+        }
         target.scrollIntoView({ block: "center" });
         target.style.outline = "2px solid rgba(192,99,42,.45)";
         target.style.outlineOffset = "4px";
